@@ -1,0 +1,333 @@
+{
+ "at": 1797935257151,
+ "solUsd": 57.32,
+ "tiers": [
+  {
+   "max": 420,
+   "min": 0,
+   "fee": 0.3
+  },
+  {
+   "max": 1470,
+   "min": 420,
+   "fee": 0.95
+  },
+  {
+   "max": 2460,
+   "min": 1470,
+   "fee": 0.9
+  },
+  {
+   "max": 3440,
+   "min": 2460,
+   "fee": 0.85
+  },
+  {
+   "max": 4420,
+   "min": 3440,
+   "fee": 0.8
+  },
+  {
+   "max": 9820,
+   "min": 4420,
+   "fee": 0.75
+  },
+  {
+   "max": 14740,
+   "min": 9820,
+   "fee": 0.7
+  },
+  {
+   "max": 19650,
+   "min": 14740,
+   "fee": 0.65
+  },
+  {
+   "max": 24560,
+   "min": 19650,
+   "fee": 0.6
+  },
+  {
+   "max": 29470,
+   "min": 24560,
+   "fee": 0.55
+  },
+  {
+   "max": 34380,
+   "min": 29470,
+   "fee": 0.5
+  },
+  {
+   "max": 39300,
+   "min": 34380,
+   "fee": 0.45
+  },
+  {
+   "max": 44210,
+   "min": 39300,
+   "fee": 0.4
+  },
+  {
+   "max": 49120,
+   "min": 44210,
+   "fee": 0.35
+  },
+  {
+   "max": 54030,
+   "min": 49120,
+   "fee": 0.3
+  },
+  {
+   "max": 58940,
+   "min": 54030,
+   "fee": 0.275
+  },
+  {
+   "max": 63860,
+   "min": 58940,
+   "fee": 0.25
+  },
+  {
+   "max": 68770,
+   "min": 63860,
+   "fee": 0.225
+  },
+  {
+   "max": 73681,
+   "min": 68770,
+   "fee": 0.2
+  },
+  {
+   "max": 78590,
+   "min": 73681,
+   "fee": 0.175
+  },
+  {
+   "max": 83500,
+   "min": 78590,
+   "fee": 0.15
+  },
+  {
+   "max": 88400,
+   "min": 83500,
+   "fee": 0.125
+  },
+  {
+   "max": 93330,
+   "min": 88400,
+   "fee": 0.1
+  },
+  {
+   "max": 98240,
+   "min": 93330,
+   "fee": 0.075
+  },
+  {
+   "max": null,
+   "min": 98240,
+   "fee": 0.05
+  }
+ ],
+ "coins": [
+  {
+   "address": "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
+   "name": "Santa Pilly",
+   "symbol": "SPILLY",
+   "image": "https://cdn.dexscreener.com/cms/images/NZ4n5Iln6YannkuO?width=128&height=128&quality=95&format=auto",
+   "mc": 1171713,
+   "vol24": 1452822,
+   "fee": 0.6,
+   "url": "https://dexscreener.com/solana/cpwrwknno29u5gcurn56yroo9fbvuepytls9acfpejfo"
+  },
+  {
+   "address": "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump",
+   "name": "The Chosen Cat",
+   "symbol": "LIGHT",
+   "image": "https://cdn.dexscreener.com/cms/images/94otWvt7qgYpwHm3?width=128&height=128&quality=95&format=auto",
+   "mc": 124112,
+   "vol24": 636310,
+   "fee": 0.9,
+   "url": "https://dexscreener.com/solana/bj2ofzarimjcqxo932v8b2fmhutjnbdqvwdp1vph3c2u"
+  },
+  {
+   "address": "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump",
+   "name": "Santa Doge",
+   "symbol": "SANTADOGE",
+   "image": "https://cdn.dexscreener.com/cms/images/dwcGRPz8AKxt-3pP?width=128&height=128&quality=95&format=auto",
+   "mc": 311826,
+   "vol24": 441703,
+   "fee": 0.75,
+   "url": "https://dexscreener.com/solana/35gftzswuthachnb4tdqi4tg5cs7g7c5ttveog2s8bx2"
+  },
+  {
+   "address": "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump",
+   "name": "oli",
+   "symbol": "OLI",
+   "image": "https://cdn.dexscreener.com/cms/images/q6QpI9cXoED7wD_U?width=128&height=128&quality=95&format=auto",
+   "mc": 31753,
+   "vol24": 317665,
+   "fee": 0.95,
+   "url": "https://dexscreener.com/solana/8d4rwr74zx6wrafj4tdrrgnjmak3xztjiuayjtpkxidp"
+  },
+  {
+   "address": "83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump",
+   "name": "Pump.fun LLM",
+   "symbol": "PILLY",
+   "image": "https://cdn.dexscreener.com/cms/images/sUPqtgTu7Pi5DtYM?width=128&height=128&quality=95&format=auto",
+   "mc": 68762,
+   "vol24": 312668,
+   "fee": 0.95,
+   "url": "https://dexscreener.com/solana/vdeh67hqmjyjzrej5icd9llu9ryesntaq7wqu1rymqf"
+  },
+  {
+   "address": "CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump",
+   "name": "SolTorrent",
+   "symbol": "SOLT",
+   "image": "https://cdn.dexscreener.com/cms/images/l3kMlntp0MLLAHQI?width=128&height=128&quality=95&format=auto",
+   "mc": 24773,
+   "vol24": 156199,
+   "fee": 0.95,
+   "url": "https://dexscreener.com/solana/g9vbzffxkh2bhztgbyfnufnyw5zubaxp5btqvez24yz"
+  },
+  {
+   "address": "2WVthqDUqTfmKniBvXz2guGwCAJSNTHKGnebUeBvpump",
+   "name": "The Pumpfun Mascot",
+   "symbol": "PILLY",
+   "image": "https://cdn.dexscreener.com/cms/images/uvq-sAxfp0tUej0a?width=128&height=128&quality=95&format=auto",
+   "mc": 7470,
+   "vol24": 134329,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/fphewb6peneyembxstaod2yhofhusgvjpc2b5bfszwen"
+  },
+  {
+   "address": "AZZVoZqbXYpAmg767Px6FuBDXHs3fGQnumHLntkCpump",
+   "name": "Ipsum",
+   "symbol": "IPSUM",
+   "image": "https://cdn.dexscreener.com/cms/images/v7kz7LJMhYu-N7f9?width=128&height=128&quality=95&format=auto",
+   "mc": 8007.62,
+   "vol24": 80271,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/4rffbohibj1xwbdbwmwrqypjhw24ye3mxcbuv67dnhnf"
+  },
+  {
+   "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "name": "Cartoon Money",
+   "symbol": "CBUCKS",
+   "image": "https://cdn.dexscreener.com/cms/images/2bajn2a05AdQGV-4?width=128&height=128&quality=95&format=auto",
+   "mc": 2444240,
+   "vol24": 59154,
+   "fee": 0.4,
+   "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb"
+  },
+  {
+   "address": "5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump",
+   "name": "World of Warcraft",
+   "symbol": "WOW",
+   "image": "https://cdn.dexscreener.com/cms/images/fWQSksLE5cCCv_rl?width=128&height=128&quality=95&format=auto",
+   "mc": 7475.24,
+   "vol24": 53609,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/czfqoodzkxbnhcazjjuh3brhsbmh9fsu5etnpkys7bu7"
+  },
+  {
+   "address": "7QgmcRM41gT9STiH8GHCq487zGQsbPvCmoQYNmHPpump",
+   "name": "Greatest Of All Tokens",
+   "symbol": "GOAT",
+   "image": "https://cdn.dexscreener.com/cms/images/rom4Ai4O09GQZ3GJ?width=128&height=128&quality=95&format=auto",
+   "mc": 1735,
+   "vol24": 45984,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/8j2sszrizrzamtjsbsdziknux8sf5u6rrxo73agfeasy"
+  },
+  {
+   "address": "3CudVPVb417zsU1CTD55p7Kn1AL7eghAJRAikPnLpump",
+   "name": "Macaquecoin",
+   "symbol": "MACAQUE",
+   "image": "https://cdn.dexscreener.com/cms/images/A5QejvLfp2rpap3P?width=128&height=128&quality=95&format=auto",
+   "mc": 1722,
+   "vol24": 45841,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/8dudshv8qjzvfpcesf4c1aqyh79hqwzxbepuxjvcvnxt"
+  },
+  {
+   "address": "6NwXUixdYBwqFTE8Atn3mQSrJE16fZUvrdzxe1FXpump",
+   "name": "workers",
+   "symbol": "WORKERS",
+   "image": "https://cdn.dexscreener.com/cms/images/N7jYAIaaOH43Y02E?width=128&height=128&quality=95&format=auto",
+   "mc": 2184.33,
+   "vol24": 44855,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/ezhjevfgdmbndrawsabu5ubd7vgrg425h8a4glksbr12"
+  },
+  {
+   "address": "78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump",
+   "name": "Return To Memes",
+   "symbol": "RTM",
+   "image": "https://cdn.dexscreener.com/cms/images/fRqb9H66g_KMJKOJ?width=128&height=128&quality=95&format=auto",
+   "mc": 53960,
+   "vol24": 42118,
+   "fee": 0.95,
+   "url": "https://dexscreener.com/solana/4gwkzc5depxp6ym47hlfb2rc39r5qf6fhd8p6gruplfw"
+  },
+  {
+   "address": "NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump",
+   "name": "Meteora Classic",
+   "symbol": "METC",
+   "image": "https://cdn.dexscreener.com/cms/images/QfW8btmLaAHKzhbi?width=128&height=128&quality=95&format=auto",
+   "mc": 1278,
+   "vol24": 42095,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/eqe2wjr2sbbkmrkuytcc5b8nvqds6fijph6mkfrvevx8"
+  },
+  {
+   "address": "7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump",
+   "name": "The Wall Street Game",
+   "symbol": "TRIMMY",
+   "image": "https://cdn.dexscreener.com/cms/images/F4boWg7safM6KY9e?width=128&height=128&quality=95&format=auto",
+   "mc": 5235,
+   "vol24": 39002,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/eruzsbj2fism31ejfsffxxqqnsm4jnryzm2clu2uqbsx"
+  },
+  {
+   "address": "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump",
+   "name": "PumpYear",
+   "symbol": "PUMPYEAR",
+   "image": "https://cdn.dexscreener.com/cms/images/TIMZIUhGcNzljBDD?width=128&height=128&quality=95&format=auto",
+   "mc": 1513,
+   "vol24": 37709,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/2kukckgyeutvtbkkypndckajeheekthxzfv7mfrilamc"
+  },
+  {
+   "address": "HPQ3nzRhTc5FdiDMDzEJBJTS9CNSdTvnRHq8pFcApump",
+   "name": "Foodcoin",
+   "symbol": "FOODCOIN",
+   "image": "https://cdn.dexscreener.com/cms/images/fUPnsYnstpGgu4tt?width=128&height=128&quality=95&format=auto",
+   "mc": 2576.65,
+   "vol24": 33309,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/ajxeu9caqmhqs7wbvvbgghvhxkbgay3wp46ukr9iwj2d"
+  },
+  {
+   "address": "578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump",
+   "name": "FROGBOY MEMECOIN",
+   "symbol": "FROGBOY",
+   "image": "https://cdn.dexscreener.com/cms/images/lKU7sIHHfUIADoL-?width=128&height=128&quality=95&format=auto",
+   "mc": 14016,
+   "vol24": 28548,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/gnnbgq7a62ogfsec8yzebpkhlmcmh2bqdtf7uv6nfrl4"
+  },
+  {
+   "address": "7J8fHG9GdM9ApPNkuHFDFcDjmJbYubRV2epbfSBCpump",
+   "name": "Mil",
+   "symbol": "MIL",
+   "image": "https://cdn.dexscreener.com/cms/images/MXenBMKxQjSjWI2A?width=128&height=128&quality=95&format=auto",
+   "mc": 1155,
+   "vol24": 24330,
+   "fee": 0.3,
+   "url": "https://dexscreener.com/solana/cbbpiwpzmf4dr8pmgzizpilnfp8ozfswyzdwctu5f5th"
+  }
+ ]
+}
