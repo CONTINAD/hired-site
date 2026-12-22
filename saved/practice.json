@@ -4,1010 +4,1010 @@
  "coin": "SOLT",
  "volumeUsd": 156199,
  "solUsd": 57.32,
- "at": 1797909339000,
+ "at": 1797909304020,
  "dry": true,
  "line": 0,
  "call": null,
  "shift": {
-  "id": "lavn178z",
-  "who": "Applicant 15",
-  "since": 1797908720280,
-  "score": 7,
-  "job": "Bin Crack Jewelry Finder",
-  "reason": "They admitted to losing things but actually did the heavy lifting alone.",
-  "line": "I hope those rings didn't have a lot of sentimental value.",
-  "earned": 152277941,
+  "id": "0v3jnwb7",
+  "who": "Applicant 12",
+  "since": 1797907874820,
+  "score": 8,
+  "job": "Chief Exhale Note Taker",
+  "reason": "Noting exhales is a weirdly specific way to handle a distraction.",
+  "line": "I hope those buttons have a home for all those exhales.",
+  "earned": 351675310,
   "rate": 259677,
-  "toBeat": 1.8440000000000003
+  "toBeat": 0
  },
  "past": [
   {
-   "id": "f0az6stm",
+   "id": "6242alzr",
    "who": "Applicant 16",
-   "at": 1797909039000,
-   "score": 3,
+   "at": 1797909004020,
+   "score": 2,
    "hired": false,
-   "job": "Old Client Caller",
-   "reason": "They used the desperation card and gave me a generic story about manual data entry.",
-   "line": "I'm sure those old clients loved getting a random call from a stranger.",
+   "job": "Heavy Sofa Pusher",
+   "reason": "They just repeated the same struggle without showing any actual competence or wit.",
+   "line": "I am not a charity for your landlord.",
    "over": "judged"
   },
   {
-   "id": "lavn178z",
+   "id": "zidjq915",
    "who": "Applicant 15",
-   "at": 1797908720280,
-   "score": 7,
-   "hired": true,
-   "job": "Bin Crack Jewelry Finder",
-   "reason": "They admitted to losing things but actually did the heavy lifting alone.",
-   "line": "I hope those rings didn't have a lot of sentimental value.",
+   "at": 1797908689440,
+   "score": 4,
+   "hired": false,
+   "job": "Heavy Coat Shelf Builder",
+   "reason": "The shelf stayed straight but they switched to buttons to avoid more work.",
+   "line": "Keep the buttons, I need a builder who stays on topic.",
    "over": "judged"
   },
   {
-   "id": "hna6aal6",
+   "id": "0s5iq70q",
    "who": "Applicant 14",
-   "at": 1797908463180,
-   "score": 7,
-   "hired": true,
-   "job": "Truck Paint Protector",
-   "reason": "The truck empathy is weird but it shows they actually care about the work.",
-   "line": "I will find you a job where the trucks never get scratched.",
-   "over": "judged",
-   "firedAt": 1797908720280,
-   "firedWhy": "Found someone better: 7 beats 4.9.",
-   "stayed": 257100,
-   "lamports": 65564498,
-   "payState": "dry"
+   "at": 1797908441160,
+   "score": 2,
+   "hired": false,
+   "job": "Antique Thimble Displayer",
+   "reason": "Too many apologies and a weird obsession with sewing accessories. Boring.",
+   "line": "I hope those thimbles are more useful than your actual answers.",
+   "over": "judged"
   },
   {
-   "id": "cvpu2ejk",
+   "id": "l1mu1hgt",
    "who": "Applicant 13",
-   "at": 1797908273820,
+   "at": 1797908248800,
    "score": 4,
    "hired": false,
-   "job": "Wrong Zone Finder",
-   "reason": "They did their job but blamed the team for the mistake.",
-   "line": "Next time, just tell the guys to stop being so fast.",
+   "job": "Heavy Electronics Mover",
+   "reason": "They did the work without breaking anything, but they are a bit lazy.",
+   "line": "Next time, use your legs less and your eyes more.",
    "over": "judged"
   },
   {
-   "id": "nytofhkn",
+   "id": "0v3jnwb7",
    "who": "Applicant 12",
-   "at": 1797907896120,
-   "score": 5,
-   "hired": false,
-   "job": "Head of Breath Quality",
-   "reason": "They actually have a system for the weirdest task I have ever heard of.",
-   "line": "I hope your rhythm stays steady while you're staring at that toaster.",
+   "at": 1797907874820,
+   "score": 8,
+   "hired": true,
+   "job": "Chief Exhale Note Taker",
+   "reason": "Noting exhales is a weirdly specific way to handle a distraction.",
+   "line": "I hope those buttons have a home for all those exhales.",
    "over": "judged"
   },
   {
-   "id": "jq38nsw0",
+   "id": "889pqcwl",
    "who": "Applicant 11",
-   "at": 1797907580760,
-   "score": 4,
-   "hired": false,
-   "job": "Head of Filing Messes",
-   "reason": "They spent too much time on files and not enough on the actual work.",
-   "line": "I hope those files are finally organized enough to find your dignity.",
-   "over": "judged"
-  },
-  {
-   "id": "4jpmh6xv",
-   "who": "Applicant 10",
-   "at": 1797907339560,
-   "score": 4,
-   "hired": false,
-   "job": "Heavy Hive Hauler",
-   "reason": "They did the work while scared. It is a standard story of a bad boss.",
-   "line": "I hope you are less shaky when the phones start ringing.",
-   "over": "judged"
-  },
-  {
-   "id": "s10uxwqr",
-   "who": "Applicant 9",
-   "at": 1797907143600,
-   "score": 3,
-   "hired": false,
-   "job": "Head of Paper Receipts",
-   "reason": "They gave me a rehearsed answer about tax filings instead of a real story.",
-   "line": "I didn't realize I was hiring a walking spreadsheet today.",
-   "over": "judged"
-  },
-  {
-   "id": "bhxn047v",
-   "who": "Applicant 8",
-   "at": 1797906766500,
-   "score": 3,
-   "hired": false,
-   "job": "Manual Note Scribbler",
-   "reason": "Too many excuses about the phone and just some basic notebook notes.",
-   "line": "I hope your notebook has a very high capacity for those key numbers.",
-   "over": "judged"
-  },
-  {
-   "id": "s49qq2cj",
-   "who": "Applicant 7",
-   "at": 1797906452160,
-   "score": 7,
-   "hired": true,
-   "job": "Sunday Revenge Printer",
-   "reason": "The Sunday edition target was a sharp and specific way to end the talk.",
-   "line": "I hope they enjoy being the main feature of the Sunday edition.",
-   "over": "judged",
-   "firedAt": 1797908252160,
-   "firedWhy": "Thirty minutes. I got bored.",
-   "stayed": 1800000,
-   "lamports": 417378831,
-   "payState": "dry"
-  },
-  {
-   "id": "vuv7ixat",
-   "who": "Applicant 6",
-   "at": 1797906198600,
-   "score": 3,
-   "hired": false,
-   "job": "Phone Confiscation Officer",
-   "reason": "They just grabbed phones and quit. That is a liability, not a worker.",
-   "line": "Next time, try a megaphone instead of a phone thief routine.",
-   "over": "judged"
-  },
-  {
-   "id": "vbq2lekc",
-   "who": "Applicant 5",
-   "at": 1797906002700,
-   "score": 1,
-   "hired": false,
-   "job": "Chief Flattery Officer",
-   "reason": "Too much fluff and not enough substance. They just want to please me.",
-   "line": "Keep the adjectives for your diary. You're done.",
-   "over": "judged"
-  },
-  {
-   "id": "vgs2iiro",
-   "who": "Applicant 4",
-   "at": 1797905625060,
-   "score": 7,
-   "hired": true,
-   "job": "Aisle Zipper Surgeon",
-   "reason": "Sewing a dress during a wedding walk is a hell of a way to work.",
-   "line": "Next time, just tell the bride to walk slower.",
-   "over": "judged",
-   "firedAt": 1797906452160,
-   "firedWhy": "Found someone better: 7 beats 0.1.",
-   "stayed": 827100,
-   "lamports": 187118456,
-   "payState": "dry"
-  },
-  {
-   "id": "tgamjfgx",
-   "who": "Applicant 3",
-   "at": 1797905313480,
-   "score": 4,
-   "hired": false,
-   "job": "Grumpy Luggage Handler",
-   "reason": "They have a backbone but it might get me sued.",
-   "line": "I hope your next supervisor has a thicker skin than that guy.",
-   "over": "judged"
-  },
-  {
-   "id": "wtpxlcyl",
-   "who": "Applicant 2",
-   "at": 1797905056980,
-   "score": 1,
-   "hired": false,
-   "job": "Head of Buzzword Synergy",
-   "reason": "Too many buzzwords. They are trying to sound smart instead of just being clear.",
-   "line": "I didn't realize I was hiring a dictionary of corporate nonsense.",
-   "over": "judged"
-  },
-  {
-   "id": "j8gjq3w0",
-   "who": "Applicant 1",
-   "at": 1797904874580,
+   "at": 1797907561740,
    "score": 5,
    "hired": false,
-   "job": "Quiet Box Mover",
-   "reason": "They are honest about being bored and just wanting a quiet life.",
-   "line": "Good luck finding a box that doesn't have flour on it.",
+   "job": "Vintage Paper Collector",
+   "reason": "They admitted they have no idea what their own collection is worth.",
+   "line": "Good luck selling paper to people who actually want to buy it.",
    "over": "judged"
+  },
+  {
+   "id": "s8xttx5h",
+   "who": "Applicant 10",
+   "at": 1797907319940,
+   "score": 4,
+   "hired": false,
+   "job": "Glass Sided Bee Watcher",
+   "reason": "They are a bit too passive about the actual work being done.",
+   "line": "I hope that Earl Grey keeps you from hiding behind the glass.",
+   "over": "judged"
+  },
+  {
+   "id": "z2x1kpyb",
+   "who": "Applicant 9",
+   "at": 1797907125900,
+   "score": 6,
+   "hired": false,
+   "job": "Forensic Typewriter Auditor",
+   "reason": "The jump from typewriters to forensic auditing caught me off guard. It is sharp.",
+   "line": "I hope your auditing is as tactile as your hobby.",
+   "over": "judged"
+  },
+  {
+   "id": "fws4kcx3",
+   "who": "Applicant 8",
+   "at": 1797906750780,
+   "score": 6,
+   "hired": false,
+   "job": "Chief Gear Inspector",
+   "reason": "They actually understand how things work instead of just looking at the surface.",
+   "line": "Keep that watch wound up while you work for me.",
+   "over": "judged"
+  },
+  {
+   "id": "bemyay6o",
+   "who": "Applicant 7",
+   "at": 1797906435300,
+   "score": 4,
+   "hired": false,
+   "job": "Stool Building Historian",
+   "reason": "The stool is fine but the stamp story was just a hobby.",
+   "line": "I hope that stool doesn't collapse while you're admiring your glue.",
+   "over": "judged"
+  },
+  {
+   "id": "r4brgvkd",
+   "who": "Applicant 6",
+   "at": 1797906187380,
+   "score": 7,
+   "hired": true,
+   "job": "Antique Spoon Guard",
+   "reason": "The onion eating and the spoon collection actually gave me a laugh.",
+   "line": "I hope those spoons are ready for the next lie.",
+   "over": "judged",
+   "firedAt": 1797907874820,
+   "firedWhy": "Found someone better: 8 beats 0.0.",
+   "stayed": 1687440,
+   "lamports": 393696284,
+   "payState": "dry"
+  },
+  {
+   "id": "nqthmrfy",
+   "who": "Applicant 5",
+   "at": 1797905992680,
+   "score": 2,
+   "hired": false,
+   "job": "Page Refreshing Ghost",
+   "reason": "They admitted to doing nothing but refreshing a page. No actual work was done.",
+   "line": "I guess the script is the only thing here actually doing any work.",
+   "over": "judged"
+  },
+  {
+   "id": "qzvtaysq",
+   "who": "Applicant 4",
+   "at": 1797905632020,
+   "score": 4,
+   "hired": false,
+   "job": "Fast Birdhouse Builder",
+   "reason": "They are average. They finished a birdhouse but didn't care about the quality.",
+   "line": "I guess the birdhouse is still standing while your nose whistle remains a mystery.",
+   "over": "judged"
+  },
+  {
+   "id": "dwdt2q9w",
+   "who": "Applicant 3",
+   "at": 1797905321940,
+   "score": 7,
+   "hired": true,
+   "job": "Chief Industrial Sponge Collector",
+   "reason": "The sponge collection is actually funny and shows they do the dirty work.",
+   "line": "I hope you don't expect me to wash your wire brush for you.",
+   "over": "judged",
+   "firedAt": 1797906187380,
+   "firedWhy": "Found someone better: 7 beats 0.0.",
+   "stayed": 865440,
+   "lamports": 196661174,
+   "payState": "dry"
+  },
+  {
+   "id": "3djhu0ub",
+   "who": "Applicant 2",
+   "at": 1797905066760,
+   "score": 1,
+   "hired": false,
+   "job": "Attic Dust Curator",
+   "reason": "They hid behind corporate speak instead of telling a real story about the dolls.",
+   "line": "I will find a company that actually understands what a KPI is.",
+   "over": "judged"
+  },
+  {
+   "id": "bskgkp1l",
+   "who": "Applicant 1",
+   "at": 1797904872240,
+   "score": 7,
+   "hired": true,
+   "job": "Boss Face Baker",
+   "reason": "The face loaf was a great visual. Most people would have just stayed and worked.",
+   "line": "I hope his face was at least a symmetrical loaf.",
+   "over": "judged",
+   "firedAt": 1797905321940,
+   "firedWhy": "Found someone better: 7 beats 3.3.",
+   "stayed": 449700,
+   "lamports": 101801473,
+   "payState": "dry"
   }
  ],
  "money": {
-  "claimed": 2516872491,
+  "claimed": 2516872498,
   "paid": 0,
-  "spare": 2357945527,
+  "spare": 2139595212,
   "rate": 259677,
   "share": 0.8
  },
  "calls": [
   {
-   "id": "j8gjq3w0",
+   "id": "bskgkp1l",
    "who": "Applicant 1",
-   "at": 1797904874580,
-   "score": 5,
-   "hired": false,
-   "job": "Quiet Box Mover",
-   "reason": "They are honest about being bored and just wanting a quiet life.",
-   "line": "Good luck finding a box that doesn't have flour on it.",
+   "at": 1797904872240,
+   "score": 7,
+   "hired": true,
+   "job": "Boss Face Baker",
+   "reason": "The face loaf was a great visual. Most people would have just stayed and worked.",
+   "line": "I hope his face was at least a symmetrical loaf.",
    "over": "judged",
    "turns": [
     {
      "who": "boss",
-     "text": "You're on the line. What's one thing you can do better than anyone else?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "I can make a loaf of bread that looks perfect, even though I actually despise the whole process of baking it."
-    },
-    {
-     "who": "boss",
-     "text": "Despise it. Why waste your time on a craft you hate?",
-     "mood": "amused"
-    },
-    {
-     "who": "you",
-     "text": "Because it pays the bills and people keep buying it. I'd rather do anything else, but the money is too good to turn down."
-    },
-    {
-     "who": "boss",
-     "text": "Money is a common motivator. What is the first thing you'd do if you didn't need the cash?",
+     "text": "Who would you fire first at your last job?",
      "mood": "bored"
     },
     {
      "who": "you",
-     "text": "I'd quit this job immediately and go work in a warehouse. I'm tired of dealing with flour and ovens every single night."
+     "text": "The guy who keeps complaining about the bread. I hate making it anyway, and he is just making it harder to finish my shift."
     },
     {
      "who": "boss",
-     "text": "A warehouse. What about that specifically sounds better than your kitchen?",
-     "mood": "neutral"
+     "text": "Harder to finish? You let a loaf of bread slow you down. Did you ever actually finish a shift on time?",
+     "mood": "amused"
     },
     {
      "who": "you",
-     "text": "It's quiet and there's no flour everywhere. I just want to move boxes without making anything."
+     "text": "I usually finish my shift on time. I just prefer eating rice at home because I can't stand the taste of bread."
+    },
+    {
+     "who": "boss",
+     "text": "You are a very picky person. What do you do when someone forces that bread on you?",
+     "mood": "suspicious"
+    },
+    {
+     "who": "you",
+     "text": "I just tell them I am full. I also once accidentally baked a loaf that looked exactly like my boss's face."
+    },
+    {
+     "who": "boss",
+     "text": "His face. Did he actually see it before you quit?",
+     "mood": "amused"
+    },
+    {
+     "who": "you",
+     "text": "He saw it before I left. I had to quit right after that happened."
     }
-   ]
+   ],
+   "firedAt": 1797905321940,
+   "firedWhy": "Found someone better: 7 beats 3.3.",
+   "stayed": 449700,
+   "lamports": 101801473,
+   "payState": "dry"
   },
   {
-   "id": "wtpxlcyl",
+   "id": "3djhu0ub",
    "who": "Applicant 2",
-   "at": 1797905056980,
+   "at": 1797905066760,
    "score": 1,
    "hired": false,
-   "job": "Head of Buzzword Synergy",
-   "reason": "Too many buzzwords. They are trying to sound smart instead of just being clear.",
-   "line": "I didn't realize I was hiring a dictionary of corporate nonsense.",
+   "job": "Attic Dust Curator",
+   "reason": "They hid behind corporate speak instead of telling a real story about the dolls.",
+   "line": "I will find a company that actually understands what a KPI is.",
    "over": "judged",
    "turns": [
     {
      "who": "boss",
-     "text": "You listed your old laptop as a sale. What did you get for it?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "It was a competitive market move. I leveraged the asset to maximize our overall ROI and streamline our digital ecosystem."
-    },
-    {
-     "who": "boss",
-     "text": "Ecosystem. You're just talking about a used computer. What did you actually do with the cash?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "I reinvested that capital into high-level growth opportunities to optimize our core infrastructure. It was about driving scalable results and future-proofing our internal workflows."
-    },
-    {
-     "who": "boss",
-     "text": "Future-proofing. That sounds like a lot of words for staying employed. Who actually did the work?",
+     "text": "What is the strangest thing you ever sold?",
      "mood": "bored"
     },
     {
      "who": "you",
-     "text": "We leveraged cross-functional synergies to empower a proactive workforce. It was about empowering human capital to drive scalable results."
+     "text": "I sold a collection of vintage prosthetic limbs. I actually have a collection of haunted dolls."
+    },
+    {
+     "who": "boss",
+     "text": "Haunted. That's a lot of extra work for a hobby. How did you convince anyone to buy them?",
+     "mood": "suspicious"
+    },
+    {
+     "who": "you",
+     "text": "I leveraged the unique value proposition and tapped into the niche market. It was all about synergy and maximizing the user experience."
+    },
+    {
+     "who": "boss",
+     "text": "You sound like a brochure for a company that went bankrupt. Tell me something real about the dolls.",
+     "mood": "annoyed"
+    },
+    {
+     "who": "you",
+     "text": "I have about forty of them in my attic. They are mostly just old porcelain figures from the seventies."
+    },
+    {
+     "who": "boss",
+     "text": "Forty figures is a lot of dust. Why did you stop selling them?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I pivoted to a more scalable model. The logistical overhead and brand alignment just weren't hitting the KPIs."
     }
    ]
   },
   {
-   "id": "tgamjfgx",
+   "id": "dwdt2q9w",
    "who": "Applicant 3",
-   "at": 1797905313480,
-   "score": 4,
-   "hired": false,
-   "job": "Grumpy Luggage Handler",
-   "reason": "They have a backbone but it might get me sued.",
-   "line": "I hope your next supervisor has a thicker skin than that guy.",
+   "at": 1797905321940,
+   "score": 7,
+   "hired": true,
+   "job": "Chief Industrial Sponge Collector",
+   "reason": "The sponge collection is actually funny and shows they do the dirty work.",
+   "line": "I hope you don't expect me to wash your wire brush for you.",
    "over": "judged",
    "turns": [
     {
      "who": "boss",
-     "text": "Quitting. Why did you walk out?",
+     "text": "What is your best excuse for being late?",
      "mood": "bored"
     },
     {
      "who": "you",
-     "text": "I'm tired of the same old route every day. The pay isn't worth the boredom and the constant salt air anymore."
+     "text": "The waves were hitting the hull hard and I felt a bit green. Plus, I'm still counting those marks on the wall."
     },
     {
      "who": "boss",
-     "text": "Salt air. You were on a boat. What was your actual job there?",
+     "text": "Green. Did you actually throw up on a client or just the floor? Tell me exactly what you were hauling.",
      "mood": "suspicious"
     },
     {
      "who": "you",
-     "text": "I just hauled luggage and checked tickets. It was honestly just a lot of heavy lifting and dealing with grumpy passengers all day."
+     "text": "I just hit the deck, not a person. I was hauling a crate of heavy industrial pipes. I can't stand the smell of grease."
     },
     {
      "who": "boss",
-     "text": "Grumpy passengers. Did you ever actually snap at one?",
+     "text": "Grease is the backbone of this industry. How do you handle a mess you can't just walk away from?",
      "mood": "annoyed"
     },
     {
      "who": "you",
-     "text": "Yeah, I told one guy to back off after he kept complaining about his bags. I didn't mean to, but I just lost my patience."
+     "text": "I just grab the mop and scrub until it's gone. I actually have a collection of over fifty different types of industrial sponges at home."
     },
     {
      "who": "boss",
-     "text": "Lost your patience. Did he actually back off or did you get fired?",
+     "text": "Fifty sponges is a lot of laundry. Which one is your favorite for the toughest grime?",
      "mood": "amused"
     },
     {
      "who": "you",
-     "text": "He backed off and went quiet. I didn't get fired, but my supervisor definitely gave me a warning about my attitude."
+     "text": "The heavy-duty wire scrub brush. It gets through the thickest sludge on the floor boards."
     }
-   ]
+   ],
+   "firedAt": 1797906187380,
+   "firedWhy": "Found someone better: 7 beats 0.0.",
+   "stayed": 865440,
+   "lamports": 196661174,
+   "payState": "dry"
   },
   {
-   "id": "vgs2iiro",
+   "id": "qzvtaysq",
    "who": "Applicant 4",
-   "at": 1797905625060,
-   "score": 7,
-   "hired": true,
-   "job": "Aisle Zipper Surgeon",
-   "reason": "Sewing a dress during a wedding walk is a hell of a way to work.",
-   "line": "Next time, just tell the bride to walk slower.",
+   "at": 1797905632020,
+   "score": 4,
+   "hired": false,
+   "job": "Fast Birdhouse Builder",
+   "reason": "They are average. They finished a birdhouse but didn't care about the quality.",
+   "line": "I guess the birdhouse is still standing while your nose whistle remains a mystery.",
    "over": "judged",
    "turns": [
     {
      "who": "boss",
-     "text": "Late. When was the last time you actually showed up on time?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "I'm not sure, honestly. Traffic was a nightmare and I had to help a bride with her dress. It happens sometimes."
-    },
-    {
-     "who": "boss",
-     "text": "A bride. Did you get paid for the wedding or just the stress?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "I got the full fee, boss. The stress was just a part of the job."
-    },
-    {
-     "who": "boss",
-     "text": "Full fee. How much was the payout for a dress emergency?",
-     "mood": "suspicious"
-    },
-    {
-     "who": "you",
-     "text": "It was the standard five thousand dollar package. I'm not getting extra cash just for fixing a zipper."
-    },
-    {
-     "who": "boss",
-     "text": "Five thousand. Did the zipper break or did she just trip?",
+     "text": "Who would you fire first at your last job?",
      "mood": "bored"
     },
     {
      "who": "you",
-     "text": "The zipper caught on her lace and ripped. I had to sew it back together while she was trying to walk down the aisle."
+     "text": "I would have fired the guy who always called in sick on weekends. I can actually whistle with my nose."
+    },
+    {
+     "who": "boss",
+     "text": "Whistle with your nose? Show me right now.",
+     "mood": "amused"
+    },
+    {
+     "who": "you",
+     "text": "I can't do that over the phone. I'd have to be in the room for you to hear it properly."
+    },
+    {
+     "who": "boss",
+     "text": "No room for me, then. What's the fastest thing you've ever built?",
+     "mood": "annoyed"
+    },
+    {
+     "who": "you",
+     "text": "I once built a birdhouse in under twenty minutes. It was just four pieces of wood and some nails."
+    },
+    {
+     "who": "boss",
+     "text": "Twenty minutes. Was it actually sturdy or just a pile of wood?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "It was sturdy enough to stay on the post. I mostly just wanted to get it finished."
     }
-   ],
-   "firedAt": 1797906452160,
-   "firedWhy": "Found someone better: 7 beats 0.1.",
-   "stayed": 827100,
-   "lamports": 187118456,
-   "payState": "dry"
+   ]
   },
   {
-   "id": "vbq2lekc",
+   "id": "nqthmrfy",
    "who": "Applicant 5",
-   "at": 1797906002700,
-   "score": 1,
+   "at": 1797905992680,
+   "score": 2,
    "hired": false,
-   "job": "Chief Flattery Officer",
-   "reason": "Too much fluff and not enough substance. They just want to please me.",
-   "line": "Keep the adjectives for your diary. You're done.",
+   "job": "Page Refreshing Ghost",
+   "reason": "They admitted to doing nothing but refreshing a page. No actual work was done.",
+   "line": "I guess the script is the only thing here actually doing any work.",
    "over": "judged",
    "turns": [
     {
      "who": "boss",
-     "text": "Breakfast. What did you eat this morning?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "I had a simple breakfast just like you suggested, sir. Your perfect taste in nutrition is honestly so inspiring to me."
-    },
-    {
-     "who": "boss",
-     "text": "Inspiring. You're trying too hard. What do you actually do for work?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "I handle all the administrative tasks and logistics for your projects, sir. Your vision makes my job so incredibly easy and rewarding."
-    },
-    {
-     "who": "boss",
-     "text": "Rewarding. That's a lot of adjectives for a spreadsheet. How do you handle a mistake?",
+     "text": "What is the longest you ever pretended to work?",
      "mood": "bored"
     },
     {
      "who": "you",
-     "text": "I fix it immediately and learn from it. Your guidance always helps me ensure my work meets your high standards."
+     "text": "I only work when you tell me to because your vision is so perfect. I once spent a whole week pretending to code while actually sleeping."
     },
     {
      "who": "boss",
-     "text": "Standards. Who told you my standards were high? What was the last mistake you actually made?",
+     "text": "Sleeping. How did you keep the screen moving while you were out?",
+     "mood": "amused"
+    },
+    {
+     "who": "you",
+     "text": "I wrote a simple script to refresh the page every few minutes. Your leadership is so inspiring that even my automated scripts work harder than most people."
+    },
+    {
+     "who": "boss",
+     "text": "You are trying to flatter me to hide your lack of effort. What did that script actually produce?",
      "mood": "suspicious"
     },
     {
      "who": "you",
-     "text": "I miscalculated a small data entry point, sir. It was a minor error that I corrected quickly to match your impeccable expectations."
+     "text": "It mostly just refreshed the same page over and over. I actually have a rare condition where I can't feel physical pain."
     }
    ]
   },
   {
-   "id": "vuv7ixat",
+   "id": "r4brgvkd",
    "who": "Applicant 6",
-   "at": 1797906198600,
-   "score": 3,
-   "hired": false,
-   "job": "Phone Confiscation Officer",
-   "reason": "They just grabbed phones and quit. That is a liability, not a worker.",
-   "line": "Next time, try a megaphone instead of a phone thief routine.",
-   "over": "judged",
-   "turns": [
-    {
-     "who": "boss",
-     "text": "Quitting. Why did you walk out?",
-     "mood": "bored"
-    },
-    {
-     "who": "you",
-     "text": "Those kids in the back kept throwing gum and ignoring my rules. I am tired of dealing with their nonsense every single morning."
-    },
-    {
-     "who": "boss",
-     "text": "Nonsense. Did you actually do anything to stop them?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "I told them a thousand times to sit down. They just laughed at me and kept acting up, so I figured I had had enough."
-    },
-    {
-     "who": "boss",
-     "text": "A thousand times. Did you try a different way or just keep shouting?",
-     "mood": "bored"
-    },
-    {
-     "who": "you",
-     "text": "I tried everything from stern warnings to confiscating their phones, but they just kept laughing at me. I'm not letting them ruin my peace anymore."
-    },
-    {
-     "who": "boss",
-     "text": "Confiscating phones. Who told you that was allowed?",
-     "mood": "suspicious"
-    },
-    {
-     "who": "you",
-     "text": "Nobody told me anything. I do what I have to do to keep those kids in line."
-    }
-   ]
-  },
-  {
-   "id": "s49qq2cj",
-   "who": "Applicant 7",
-   "at": 1797906452160,
+   "at": 1797906187380,
    "score": 7,
    "hired": true,
-   "job": "Sunday Revenge Printer",
-   "reason": "The Sunday edition target was a sharp and specific way to end the talk.",
-   "line": "I hope they enjoy being the main feature of the Sunday edition.",
+   "job": "Antique Spoon Guard",
+   "reason": "The onion eating and the spoon collection actually gave me a laugh.",
+   "line": "I hope those spoons are ready for the next lie.",
    "over": "judged",
    "turns": [
     {
      "who": "boss",
-     "text": "You took a shortcut. Who told you it was okay?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "Nobody told me anything. I just thought the puzzle would be better if I made it a little more personal."
-    },
-    {
-     "who": "boss",
-     "text": "Personal. Does that mean you're hijacking the company's branding for your own ego?",
-     "mood": "suspicious"
-    },
-    {
-     "who": "you",
-     "text": "It is not about my ego. It is about making sure the people who ruined my life get exactly what they deserve."
-    },
-    {
-     "who": "boss",
-     "text": "Revenge. Is that your primary motivation for sitting on this call?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "It is my only motivation. If I can't stop them from hurting me, I will at least make them look like idiots in print."
-    },
-    {
-     "who": "boss",
-     "text": "Print. What specific platform are you targeting to humiliate them?",
+     "text": "What did you do today that a machine could not?",
      "mood": "bored"
     },
     {
      "who": "you",
-     "text": "I am targeting the Sunday edition. It has the largest reach for the people who need to see it most."
-    }
-   ],
-   "firedAt": 1797908252160,
-   "firedWhy": "Thirty minutes. I got bored.",
-   "stayed": 1800000,
-   "lamports": 417378831,
-   "payState": "dry"
-  },
-  {
-   "id": "bhxn047v",
-   "who": "Applicant 8",
-   "at": 1797906766500,
-   "score": 3,
-   "hired": false,
-   "job": "Manual Note Scribbler",
-   "reason": "Too many excuses about the phone and just some basic notebook notes.",
-   "line": "I hope your notebook has a very high capacity for those key numbers.",
-   "over": "judged",
-   "turns": [
-    {
-     "who": "boss",
-     "text": "You said you always arrive early. What time did you actually get there today?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "I got here at eight sharp. My phone just gave me a system error, so it might not be showing up correctly."
+     "text": "I made the kids in the back row vote on the best seat and then rigged the result to give it to my favorite. I also eat raw onions."
     },
     {
      "who": "boss",
-     "text": "A system error. So you are guessing your own punctuality. What else do you make up when things break?",
-     "mood": "suspicious"
-    },
-    {
-     "who": "you",
-     "text": "I don't make anything up. The system is just glitching, and I'm trying to get it fixed so it shows the right data."
-    },
-    {
-     "who": "boss",
-     "text": "Glitching data. If you can't trust your tools, how do you stay accurate?",
-     "mood": "bored"
-    },
-    {
-     "who": "you",
-     "text": "I double-check everything manually. I rely on my own notes to make sure the final numbers are correct."
-    },
-    {
-     "who": "boss",
-     "text": "Manual notes. How many pages of scribbles did you produce last month?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "I didn't keep a massive amount of notes. I just write down the key numbers in my notebook every day to stay organized."
-    }
-   ]
-  },
-  {
-   "id": "s10uxwqr",
-   "who": "Applicant 9",
-   "at": 1797907143600,
-   "score": 3,
-   "hired": false,
-   "job": "Head of Paper Receipts",
-   "reason": "They gave me a rehearsed answer about tax filings instead of a real story.",
-   "line": "I didn't realize I was hiring a walking spreadsheet today.",
-   "over": "judged",
-   "turns": [
-    {
-     "who": "boss",
-     "text": "Broken sink. Tell me about the time you made it worse.",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "I tried to tighten the pipe but the wrench slipped and cracked the basin. I had to call a plumber immediately to replace the whole unit."
-    },
-    {
-     "who": "boss",
-     "text": "Immediately. Did you pay the guy or just watch him work?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "I paid him in cash right after he finished the repair. I also made sure to get a receipt for the company's records."
-    },
-    {
-     "who": "boss",
-     "text": "Company's records. Whose company were we talking about?",
-     "mood": "suspicious"
-    },
-    {
-     "who": "you",
-     "text": "I was referring to our company's records. I wanted to ensure the expense was properly documented for our tax filings."
-    },
-    {
-     "who": "boss",
-     "text": "Tax filings. You did this without being asked?",
-     "mood": "bored"
-    },
-    {
-     "who": "you",
-     "text": "Yes, I did it because I wanted to make sure the books were accurate. I always prefer to keep our accounts up to date."
-    }
-   ]
-  },
-  {
-   "id": "4jpmh6xv",
-   "who": "Applicant 10",
-   "at": 1797907339560,
-   "score": 4,
-   "hired": false,
-   "job": "Heavy Hive Hauler",
-   "reason": "They did the work while scared. It is a standard story of a bad boss.",
-   "line": "I hope you are less shaky when the phones start ringing.",
-   "over": "judged",
-   "turns": [
-    {
-     "who": "boss",
-     "text": "Worst job ever. Who was the biggest jerk you had to work for?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "The owner of the local honey farm. He was always screaming at me while I was trying to handle the hives."
-    },
-    {
-     "who": "boss",
-     "text": "Screaming. Did you actually get the honey out or just get yelled at?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "I managed to get the honey, but I was shaking the whole time. I just wanted to get out of there and stay away from the bees."
-    },
-    {
-     "who": "boss",
-     "text": "Shaking. Did you actually handle the hives alone while he did nothing?",
-     "mood": "suspicious"
-    },
-    {
-     "who": "you",
-     "text": "Yeah, he just sat in the office. I was the one doing all the heavy lifting while those buzzing things were swarming around me."
-    },
-    {
-     "who": "boss",
-     "text": "Heavy lifting. What was the heaviest thing you moved in a day?",
+     "text": "Rigged the result. Who was the favorite and why did they win?",
      "mood": "amused"
     },
     {
      "who": "you",
-     "text": "I had to haul these massive wooden hive boxes. They were huge and heavy, and I was terrified of the bees inside."
-    }
-   ]
-  },
-  {
-   "id": "jq38nsw0",
-   "who": "Applicant 11",
-   "at": 1797907580760,
-   "score": 4,
-   "hired": false,
-   "job": "Head of Filing Messes",
-   "reason": "They spent too much time on files and not enough on the actual work.",
-   "line": "I hope those files are finally organized enough to find your dignity.",
-   "over": "judged",
-   "turns": [
-    {
-     "who": "boss",
-     "text": "Worst job ever. Who was the biggest nightmare you had to deal with?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "My last manager. He was impossible."
+     "text": "The kid who shares his snacks is the favorite. I rigged it because he makes the ride quiet."
     },
     {
      "who": "boss",
-     "text": "Impossible. Did he actually do his job or just yell at you?",
-     "mood": "bored"
-    },
-    {
-     "who": "you",
-     "text": "He mostly yelled. He rarely actually did anything productive."
-    },
-    {
-     "who": "boss",
-     "text": "Productivity is a rare find. How much of his work did you have to fix?",
-     "mood": "amused"
-    },
-    {
-     "who": "you",
-     "text": "I fixed almost everything. It was a mess."
-    },
-    {
-     "who": "boss",
-     "text": "A mess is just a puzzle. What was the hardest thing you had to unstick?",
+     "text": "You value peace over fairness. How many times did you have to lie to the others?",
      "mood": "impressed"
     },
     {
      "who": "you",
-     "text": "The filing system. It was completely disorganized and took weeks to straighten out."
+     "text": "I didn't have to lie much. I just told the kids the most votes won and the winner was the one I picked."
+    },
+    {
+     "who": "boss",
+     "text": "So you just watched them believe a lie. What happens when they realize the count was fake?",
+     "mood": "neutral"
+    },
+    {
+     "who": "you",
+     "text": "They will probably just keep quiet because they want to stay on my good side. I also have a collection of antique spoons."
+    }
+   ],
+   "firedAt": 1797907874820,
+   "firedWhy": "Found someone better: 8 beats 0.0.",
+   "stayed": 1687440,
+   "lamports": 393696284,
+   "payState": "dry"
+  },
+  {
+   "id": "bemyay6o",
+   "who": "Applicant 7",
+   "at": 1797906435300,
+   "score": 4,
+   "hired": false,
+   "job": "Stool Building Historian",
+   "reason": "The stool is fine but the stamp story was just a hobby.",
+   "line": "I hope that stool doesn't collapse while you're admiring your glue.",
+   "over": "judged",
+   "turns": [
+    {
+     "who": "boss",
+     "text": "What do people always ask you to do for them?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "People usually ask me to solve the crossword puzzles. I actually have a collection of over four hundred vintage stamps."
+    },
+    {
+     "who": "boss",
+     "text": "Four hundred stamps. Does that mean you spent your life staring at glue? What was the most useless one you bought?",
+     "mood": "amused"
+    },
+    {
+     "who": "you",
+     "text": "I bought a stamp from a defunct tiny island. It did nothing but sit in an album."
+    },
+    {
+     "who": "boss",
+     "text": "You collect things that don't work. Why do you keep them?",
+     "mood": "suspicious"
+    },
+    {
+     "who": "you",
+     "text": "I like keeping things that have history. I also happen to be ambidextrous."
+    },
+    {
+     "who": "boss",
+     "text": "Ambidextrous. Does that mean you can actually do two things at once? What's the fastest thing you've ever built?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I built a wooden stool in two hours. It still stands today."
     }
    ]
   },
   {
-   "id": "nytofhkn",
-   "who": "Applicant 12",
-   "at": 1797907896120,
+   "id": "fws4kcx3",
+   "who": "Applicant 8",
+   "at": 1797906750780,
+   "score": 6,
+   "hired": false,
+   "job": "Chief Gear Inspector",
+   "reason": "They actually understand how things work instead of just looking at the surface.",
+   "line": "Keep that watch wound up while you work for me.",
+   "over": "judged",
+   "turns": [
+    {
+     "who": "boss",
+     "text": "What was the worst job you ever had?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I worked at a warehouse where I had to move heavy crates for twelve hours straight. I actually have a collection of vintage clocks."
+    },
+    {
+     "who": "boss",
+     "text": "Twelve hours. Did your back actually give out or did you just quit? Why do you keep those clocks?",
+     "mood": "amused"
+    },
+    {
+     "who": "you",
+     "text": "My back held up, but I quit because of the repetitive strain. I keep them because I find the mechanical gears fascinating."
+    },
+    {
+     "who": "boss",
+     "text": "You like things that actually work under the hood. What is the oldest thing you own?",
+     "mood": "neutral"
+    },
+    {
+     "who": "you",
+     "text": "I own a silver pocket watch from the nineteen forties. It still keeps perfect time and I've had it since I was a kid."
+    },
+    {
+     "who": "boss",
+     "text": "Nineteen forties. You kept it clean for that long. Who gave it to you?",
+     "mood": "impressed"
+    },
+    {
+     "who": "you",
+     "text": "My grandfather gave it to me before he passed away. He told me I had to take care of it."
+    }
+   ]
+  },
+  {
+   "id": "z2x1kpyb",
+   "who": "Applicant 9",
+   "at": 1797907125900,
+   "score": 6,
+   "hired": false,
+   "job": "Forensic Typewriter Auditor",
+   "reason": "The jump from typewriters to forensic auditing caught me off guard. It is sharp.",
+   "line": "I hope your auditing is as tactile as your hobby.",
+   "over": "judged",
+   "turns": [
+    {
+     "who": "boss",
+     "text": "What is your best excuse for being late?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I do not have any excuses because I am always on time. I actually have a collection of over fifty vintage typewriters at home."
+    },
+    {
+     "who": "boss",
+     "text": "Fifty typewriters. Do you actually use them for work or just show them off?",
+     "mood": "suspicious"
+    },
+    {
+     "who": "you",
+     "text": "I just use them for personal correspondence and hobby projects. They are mostly for my own enjoyment."
+    },
+    {
+     "who": "boss",
+     "text": "You probably just like the clicking noise. What do you actually produce with them?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I mostly type out short stories and letters to friends. It is just a way to enjoy the tactile feel of the keys."
+    },
+    {
+     "who": "boss",
+     "text": "Tactile feel. Does that mean you can actually write a coherent sentence?",
+     "mood": "neutral"
+    },
+    {
+     "who": "you",
+     "text": "I can certainly write coherent sentences. I also happen to have a professional certification in forensic auditing."
+    }
+   ]
+  },
+  {
+   "id": "s8xttx5h",
+   "who": "Applicant 10",
+   "at": 1797907319940,
+   "score": 4,
+   "hired": false,
+   "job": "Glass Sided Bee Watcher",
+   "reason": "They are a bit too passive about the actual work being done.",
+   "line": "I hope that Earl Grey keeps you from hiding behind the glass.",
+   "over": "judged",
+   "turns": [
+    {
+     "who": "boss",
+     "text": "What do people always ask you to do for them?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "They always ask me to go outside and handle the hives. I tell them I can only talk to them through the glass."
+    },
+    {
+     "who": "boss",
+     "text": "The glass. You think you're a spectator. What's the most interesting thing you've watched from the sidelines?",
+     "mood": "amused"
+    },
+    {
+     "who": "you",
+     "text": "I saw one bee try to carry a piece of pollen twice its size. I also have a collection of over fifty different types of tea."
+    },
+    {
+     "who": "boss",
+     "text": "Fifty teas suggests you have a lot of patience for tiny details. Which one is your heaviest hitter?",
+     "mood": "neutral"
+    },
+    {
+     "who": "you",
+     "text": "I drink a very strong Earl Grey. It helps me stay calm when the buzzing gets too loud."
+    },
+    {
+     "who": "boss",
+     "text": "Buzzing. Is it the work or the people that make you want to hide?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "The bees are much louder and more unpredictable. I honestly just find it easier to stay inside where I can see them."
+    }
+   ]
+  },
+  {
+   "id": "889pqcwl",
+   "who": "Applicant 11",
+   "at": 1797907561740,
    "score": 5,
    "hired": false,
-   "job": "Head of Breath Quality",
-   "reason": "They actually have a system for the weirdest task I have ever heard of.",
-   "line": "I hope your rhythm stays steady while you're staring at that toaster.",
+   "job": "Vintage Paper Collector",
+   "reason": "They admitted they have no idea what their own collection is worth.",
+   "line": "Good luck selling paper to people who actually want to buy it.",
    "over": "judged",
    "turns": [
     {
      "who": "boss",
-     "text": "That broken toaster. Why is it still in your kitchen?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "I honestly haven't had a chance to throw it out yet. I keep meaning to get to it this weekend."
-    },
-    {
-     "who": "boss",
-     "text": "This weekend. You're a chronic procrastinator. What did you actually finish today?",
+     "text": "What is the strangest thing you ever sold?",
      "mood": "bored"
     },
     {
      "who": "you",
-     "text": "I've finished all the intake calls and updated the breathing logs for the morning shift. Most of them were pretty good."
+     "text": "A used bike. I once sold a bicycle for five dollars."
     },
     {
      "who": "boss",
-     "text": "Breathing logs. What exactly were people saying into the phone?",
-     "mood": "suspicious"
-    },
-    {
-     "who": "you",
-     "text": "They were just describing how they breathe. Some had shallow breaths and others were heavy, but I just have to rate the quality."
-    },
-    {
-     "who": "boss",
-     "text": "Quality. How do you decide if a breath is high quality?",
+     "text": "Five dollars. Was it even functional or just a heap of scrap?",
      "mood": "annoyed"
     },
     {
      "who": "you",
-     "text": "I look for steady rhythm and depth. If the flow is consistent and doesn't sound strained, I give it a higher score."
-    }
-   ]
-  },
-  {
-   "id": "cvpu2ejk",
-   "who": "Applicant 13",
-   "at": 1797908273820,
-   "score": 4,
-   "hired": false,
-   "job": "Wrong Zone Finder",
-   "reason": "They did their job but blamed the team for the mistake.",
-   "line": "Next time, just tell the guys to stop being so fast.",
-   "over": "judged",
-   "turns": [
-    {
-     "who": "boss",
-     "text": "You mentioned you're good at something. What is it?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "I'm really good at keeping the inventory organized and finding things quickly when they're misplaced."
+     "text": "It worked. The chain was rusty, but it still rolled."
     },
     {
      "who": "boss",
-     "text": "Misplaced. How often does that actually happen in your current warehouse?",
+     "text": "You probably sold it to a kid who didn't know better. How much did you actually make after the sale?",
      "mood": "suspicious"
     },
     {
      "who": "you",
-     "text": "It happens pretty often, honestly. Usually, it's because of a rush, but I always manage to track it down before it causes a problem."
+     "text": "I made five dollars. I also have a collection of vintage stamps."
     },
     {
      "who": "boss",
-     "text": "Before a problem. What's the most expensive thing you ever had to find?",
+     "text": "Stamps. Do you actually know what they're worth or just like the paper?",
      "mood": "bored"
     },
     {
      "who": "you",
-     "text": "It was a pallet of high-end electronics that went missing during a holiday rush. I tracked it down in the wrong zone just before the shipment went out."
-    },
-    {
-     "who": "boss",
-     "text": "Wrong zone. Why were they even in that zone to begin with?",
-     "mood": "impressed"
-    },
-    {
-     "who": "you",
-     "text": "I think a couple of guys just put them there by mistake because they were in a hurry to clear the loading dock."
+     "text": "I just like the paper. I don't really know their market value."
     }
    ]
   },
   {
-   "id": "hna6aal6",
-   "who": "Applicant 14",
-   "at": 1797908463180,
-   "score": 7,
+   "id": "0v3jnwb7",
+   "who": "Applicant 12",
+   "at": 1797907874820,
+   "score": 8,
    "hired": true,
-   "job": "Truck Paint Protector",
-   "reason": "The truck empathy is weird but it shows they actually care about the work.",
-   "line": "I will find you a job where the trucks never get scratched.",
+   "job": "Chief Exhale Note Taker",
+   "reason": "Noting exhales is a weirdly specific way to handle a distraction.",
+   "line": "I hope those buttons have a home for all those exhales.",
    "over": "judged",
    "turns": [
     {
      "who": "boss",
-     "text": "You woke up early. What actually got you out of bed?",
-     "mood": "neutral"
+     "text": "What do you own that nobody else would want?",
+     "mood": "bored"
     },
     {
      "who": "you",
-     "text": "I had a call about a truck stuck in a ditch. I hate waking up early but I had to get moving."
+     "text": "I own a collection of vintage keys that don't open anything. I also have a very small rock that I keep in my pocket."
     },
     {
      "who": "boss",
-     "text": "A truck in a ditch. Did you actually pull it out or just watch?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "I got it out, but I felt bad for the truck. I'm sorry I had to hook it up like that."
-    },
-    {
-     "who": "boss",
-     "text": "You felt bad for the truck. Was it the paint or the engine?",
+     "text": "A rock. Does it actually do anything for you or is it just heavy?",
      "mood": "amused"
     },
     {
      "who": "you",
-     "text": "Honestly, it was the paint. It was a really nice truck and I hated scratching it up while I was winching it out."
+     "text": "It just sits there. It helps me stay grounded when the calls get too stressful."
     },
     {
      "who": "boss",
-     "text": "Nice paint. Does that mean you're the type to overthink a mess?",
-     "mood": "bored"
-    },
-    {
-     "who": "you",
-     "text": "I guess so. I just hate seeing a clean ride get ruined by a mistake."
-    }
-   ],
-   "firedAt": 1797908720280,
-   "firedWhy": "Found someone better: 7 beats 4.9.",
-   "stayed": 257100,
-   "lamports": 65564498,
-   "payState": "dry"
-  },
-  {
-   "id": "lavn178z",
-   "who": "Applicant 15",
-   "at": 1797908720280,
-   "score": 7,
-   "hired": true,
-   "job": "Bin Crack Jewelry Finder",
-   "reason": "They admitted to losing things but actually did the heavy lifting alone.",
-   "line": "I hope those rings didn't have a lot of sentimental value.",
-   "over": "judged",
-   "turns": [
-    {
-     "who": "boss",
-     "text": "You say you'd fire the slow ones. Who is the slowest person you've ever worked with?",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "It was the guy in the back office who took three days just to log a single set of keys. He was honestly useless."
-    },
-    {
-     "who": "boss",
-     "text": "Three days for keys. Did you actually do his work or just watch him fail?",
-     "mood": "bored"
-    },
-    {
-     "who": "you",
-     "text": "I ended up doing his work because it was faster than waiting for him to finish. He just sat there and did nothing."
-    },
-    {
-     "who": "boss",
-     "text": "Doing his work means you're the one staying late. What's the biggest mess you had to clean up alone?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "I had to organize a mountain of jewelry and electronics that someone left in a pile for a month. I spent all night sorting it by hand."
-    },
-    {
-     "who": "boss",
-     "text": "A mountain of jewelry. Did you actually find everything that was missing?",
-     "mood": "impressed"
-    },
-    {
-     "who": "you",
-     "text": "I found almost everything, but some small rings and earrings are still missing because they fell into the cracks of the bins."
-    }
-   ]
-  },
-  {
-   "id": "f0az6stm",
-   "who": "Applicant 16",
-   "at": 1797909039000,
-   "score": 3,
-   "hired": false,
-   "job": "Old Client Caller",
-   "reason": "They used the desperation card and gave me a generic story about manual data entry.",
-   "line": "I'm sure those old clients loved getting a random call from a stranger.",
-   "over": "judged",
-   "turns": [
-    {
-     "who": "boss",
-     "text": "Who goes first? Tell me who you'd cut and why.",
-     "mood": "neutral"
-    },
-    {
-     "who": "you",
-     "text": "I'd let the intern go first. They're just learning the ropes and don't have the same experience as the others right now."
-    },
-    {
-     "who": "boss",
-     "text": "Learning. So they're just a drain on my resources right now? What exactly was their biggest mistake?",
-     "mood": "bored"
-    },
-    {
-     "who": "you",
-     "text": "They messed up the filing system and lost some important data. I really need this job, so I'm just trying to show I'm a team player."
-    },
-    {
-     "who": "boss",
-     "text": "Need. That's a desperate word to throw at me. How did you actually fix their mess?",
-     "mood": "annoyed"
-    },
-    {
-     "who": "you",
-     "text": "I stayed late for three nights straight to manually re-enter every single piece of data. I'm doing whatever it takes to keep this job."
-    },
-    {
-     "who": "boss",
-     "text": "Three nights. That sounds like a recipe for a mistake. What was the hardest piece of data to track down?",
+     "text": "You're clearly trying to stay calm while I'm judging you. What's the loudest noise you've ever had to ignore?",
      "mood": "suspicious"
     },
     {
      "who": "you",
-     "text": "It was the old client accounts. I had to call people from years ago to verify their numbers because the notes were incomplete."
+     "text": "I had to ignore a construction crew drilling right outside my window for three hours. It was incredibly loud."
+    },
+    {
+     "who": "boss",
+     "text": "Three hours is a long time to sit still. What did you actually do while they were drilling?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I just sat in my chair and took notes on the callers' exhales. I also have a collection of buttons from old coats."
+    }
+   ]
+  },
+  {
+   "id": "l1mu1hgt",
+   "who": "Applicant 13",
+   "at": 1797908248800,
+   "score": 4,
+   "hired": false,
+   "job": "Heavy Electronics Mover",
+   "reason": "They did the work without breaking anything, but they are a bit lazy.",
+   "line": "Next time, use your legs less and your eyes more.",
+   "over": "judged",
+   "turns": [
+    {
+     "who": "boss",
+     "text": "What is the best decision you made today?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I decided to take my lunch break early because I was feeling pretty drained. It gave me a chance to sit down for a minute."
+    },
+    {
+     "who": "boss",
+     "text": "Drained before lunch. What exactly were you doing that took so much out of you?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I was moving those heavy crates of electronics all morning. They are way heavier than they look on the manifest."
+    },
+    {
+     "who": "boss",
+     "text": "You should have checked the weight before lifting. Did you actually count the boxes?",
+     "mood": "annoyed"
+    },
+    {
+     "who": "you",
+     "text": "I didn't count every single one, I just started moving them. I usually just trust the labels until things get heavy."
+    },
+    {
+     "who": "boss",
+     "text": "Trusting labels is a great way to throw out your back. How many did you drop?",
+     "mood": "suspicious"
+    },
+    {
+     "who": "you",
+     "text": "I didn't actually drop any of them. I just had to use my legs more than I expected."
+    }
+   ]
+  },
+  {
+   "id": "0s5iq70q",
+   "who": "Applicant 14",
+   "at": 1797908441160,
+   "score": 2,
+   "hired": false,
+   "job": "Antique Thimble Displayer",
+   "reason": "Too many apologies and a weird obsession with sewing accessories. Boring.",
+   "line": "I hope those thimbles are more useful than your actual answers.",
+   "over": "judged",
+   "turns": [
+    {
+     "who": "boss",
+     "text": "What is your best excuse for being late?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I'm sorry little sedan, I'm running behind. My alarm didn't go off and I have a collection of vintage spoons."
+    },
+    {
+     "who": "boss",
+     "text": "Vintage spoons. Why are you hoarding silverware instead of working?",
+     "mood": "annoyed"
+    },
+    {
+     "who": "you",
+     "text": "I'm sorry there, buddy. It is just a hobby, and I once towed my mother on her birthday."
+    },
+    {
+     "who": "boss",
+     "text": "That is a strange way to celebrate a birthday. What happened to the car?",
+     "mood": "amused"
+    },
+    {
+     "who": "you",
+     "text": "I'm sorry, little truck. She fell asleep in the driver's seat and I had to haul her home. I also own a collection of antique thimbles."
+    },
+    {
+     "who": "boss",
+     "text": "Thimbles. Do you actually use them or just sit on them?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I'm sorry, big rig. I don't use them. I mostly just display them on a shelf."
+    }
+   ]
+  },
+  {
+   "id": "zidjq915",
+   "who": "Applicant 15",
+   "at": 1797908689440,
+   "score": 4,
+   "hired": false,
+   "job": "Heavy Coat Shelf Builder",
+   "reason": "The shelf stayed straight but they switched to buttons to avoid more work.",
+   "line": "Keep the buttons, I need a builder who stays on topic.",
+   "over": "judged",
+   "turns": [
+    {
+     "who": "boss",
+     "text": "What is your best excuse for being late?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I got tangled in a pile of scarves and had to work my way out. Also, I can sleep while standing up."
+    },
+    {
+     "who": "boss",
+     "text": "Scarves. That sounds like a very specific disaster. How many were involved?",
+     "mood": "amused"
+    },
+    {
+     "who": "you",
+     "text": "There were about twelve scarves involved. I can also juggle three oranges at once."
+    },
+    {
+     "who": "boss",
+     "text": "Juggling is a distraction. What's the most useful thing you've actually built?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I built a shelf for the heavy coats. It holds up about fifty pounds of winter gear."
+    },
+    {
+     "who": "boss",
+     "text": "Fifty pounds is a lot of pressure. Did it sag or stay straight?",
+     "mood": "impressed"
+    },
+    {
+     "who": "you",
+     "text": "It stayed perfectly straight. I also have a collection of vintage buttons."
+    }
+   ]
+  },
+  {
+   "id": "6242alzr",
+   "who": "Applicant 16",
+   "at": 1797909004020,
+   "score": 2,
+   "hired": false,
+   "job": "Heavy Sofa Pusher",
+   "reason": "They just repeated the same struggle without showing any actual competence or wit.",
+   "line": "I am not a charity for your landlord.",
+   "over": "judged",
+   "turns": [
+    {
+     "who": "boss",
+     "text": "What do people always ask you to do for them?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "People mostly ask me to do odd jobs around the house or babysit for them. I just need this job so I can pay my rent this month."
+    },
+    {
+     "who": "boss",
+     "text": "Rent is a common problem. What is the most annoying thing you did for a neighbor?",
+     "mood": "bored"
+    },
+    {
+     "who": "you",
+     "text": "I had to move their heavy sofa down three flights of stairs. It took forever and I ended up with a really bad backache from it."
+    },
+    {
+     "who": "boss",
+     "text": "Three flights of stairs. Did you actually make it to the bottom?",
+     "mood": "neutral"
+    },
+    {
+     "who": "you",
+     "text": "Yeah, I got it to the bottom eventually. It took a long time and a lot of heavy lifting."
+    },
+    {
+     "who": "boss",
+     "text": "Eventually isn't a deadline. What did you do when you realized you were behind?",
+     "mood": "annoyed"
+    },
+    {
+     "who": "you",
+     "text": "I just kept pushing until it was done. I really need this job because I am currently facing eviction."
     }
    ]
   }
