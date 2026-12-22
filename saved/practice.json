@@ -135,10 +135,10 @@
    "reason": "The Sunday edition target was a sharp and specific way to end the talk.",
    "line": "I hope they enjoy being the main feature of the Sunday edition.",
    "over": "judged",
-   "firedAt": 1797908333820,
+   "firedAt": 1797908252160,
    "firedWhy": "Thirty minutes. I got bored.",
-   "stayed": 1881660,
-   "lamports": 436313918,
+   "stayed": 1800000,
+   "lamports": 417378831,
    "payState": "dry"
   },
   {
@@ -216,7 +216,7 @@
  "money": {
   "claimed": 2516872491,
   "paid": 0,
-  "spare": 2339010440,
+  "spare": 2357945527,
   "rate": 259677,
   "share": 0.8
  },
@@ -559,10 +559,10 @@
      "text": "I am targeting the Sunday edition. It has the largest reach for the people who need to see it most."
     }
    ],
-   "firedAt": 1797908333820,
+   "firedAt": 1797908252160,
    "firedWhy": "Thirty minutes. I got bored.",
-   "stayed": 1881660,
-   "lamports": 436313918,
+   "stayed": 1800000,
+   "lamports": 417378831,
    "payState": "dry"
   },
   {
